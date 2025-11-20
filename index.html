@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Terminal Website</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Terminal Mode -->
+  <div id="terminal-wrapper">
+    <div id="terminal">
+      <div id="history"></div>
+
+      <div id="input-line">
+        <span class="prompt">vibe@user:~$</span>
+        <span id="input-text"></span>
+        <span id="cursor" class="cursor">█</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mario Mode -->
+  <div id="mario-wrapper" class="hidden">
+    <canvas id="mario-canvas"></canvas>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
